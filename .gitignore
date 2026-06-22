@@ -1,0 +1,16 @@
+# Keil 编译生成的垃圾文件夹和文件
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.htm
+*.bak
+*.lst
+*.lnp
+*.m51
+*.map
+*.xrf
+*.dep
+*.uvoptx
+*.uvguix.*
